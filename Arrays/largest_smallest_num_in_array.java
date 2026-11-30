@@ -4,6 +4,9 @@ import java.util.*;
 public class largest_smallest_num_in_array {
 
     public static int getLargest(int numbers[]) {
+
+        // min max are the predefine classes used for min and max values
+        
         int largest = Integer.MIN_VALUE; //-minus infinity
         int smallest = Integer.MAX_VALUE; //plus infinity
         
