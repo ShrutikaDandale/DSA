@@ -1,6 +1,6 @@
 package Arrays;
 
-public class max_subarray_sum {
+public class max_subarray_sum_brute_force {
     public static void maxSubarraysSum(int numbers[]){
         int currSum = 0;
         int maxSum = Integer.MIN_VALUE;
